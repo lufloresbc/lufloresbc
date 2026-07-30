@@ -1,10 +1,12 @@
 # Hola, soy Lucía Flores 👋
 
+## 👩‍💻 Sobre mí
 Soy **Ingeniera en Desarrollo y Gestión de Software** enfocada en el desarrollo de aplicaciones web y soluciones tecnológicas.
 
-Tengo experiencia en la creación de aplicaciones para la gestión de información, automatización de procesos y optimización de operaciones empresariales, utilizando tecnologías como Laravel, PHP, React y MySQL.
+Cuento con experiencia en tecnologías backend y frontend, desarrollando sistemas para la gestión de información, automatización de procesos y optimización de operaciones.
 
 Me interesa desarrollar sistemas eficientes, escalables y orientados a resolver necesidades reales.
+
 
 ## 🚀 Tecnologías
 
@@ -25,6 +27,7 @@ Me interesa desarrollar sistemas eficientes, escalables y orientados a resolver 
 - Composer
 - VS Code
 - Postman
+
 
 ## 💻 Proyectos destacados
 

@@ -2,7 +2,9 @@
 
 Soy **Ingeniera en Desarrollo y Gestión de Software** enfocada en el desarrollo de aplicaciones web y soluciones tecnológicas.
 
-Actualmente trabajo con tecnologías backend y frontend, creando sistemas para la gestión de información, automatización de procesos y optimización de operaciones.
+Tengo experiencia en la creación de aplicaciones para la gestión de información, automatización de procesos y optimización de operaciones empresariales, utilizando tecnologías como Laravel, PHP, React y MySQL.
+
+Me interesa desarrollar sistemas eficientes, escalables y orientados a resolver necesidades reales.
 
 ## 🚀 Tecnologías
 

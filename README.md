@@ -20,6 +20,7 @@ Me interesa desarrollar sistemas eficientes, escalables y orientados a resolver 
 - React
 - HTML5
 - CSS3
+- Tailwind CSS
 
 ### Herramientas
 - Git

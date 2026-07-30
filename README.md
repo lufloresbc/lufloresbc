@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hola, soy Lucía Flores 👋
 
-<!--
-**lufloresbc/lufloresbc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy **Ingeniera en Desarrollo y Gestión de Software** enfocada en el desarrollo de aplicaciones web y soluciones tecnológicas.
 
-Here are some ideas to get you started:
+Actualmente trabajo con tecnologías backend y frontend, creando sistemas para la gestión de información, automatización de procesos y optimización de operaciones.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologías
+
+### Backend
+- PHP
+- Laravel
+- MySQL
+
+### Frontend
+- JavaScript
+- React
+- HTML5
+- CSS3
+
+### Herramientas
+- Git
+- GitHub
+- Composer
+- VS Code
+- Postman
+
+## 💻 Proyectos destacados
+
+### 📦 NetAssets
+Sistema de gestión de activos tecnológicos desarrollado con Laravel y MySQL.
+
+Funciones principales:
+- Gestión de equipos tecnológicos
+- Control de áreas y tipos de equipo
+- Reportes
+- Generación de etiquetas
+- Administración de inventario
+
+### 🛠 Sistema de Soportes
+Aplicación web para registro y seguimiento de incidencias técnicas.
+
+Funciones principales:
+- Registro de soportes
+- Control de departamentos
+- Seguimiento de solicitudes
+- Reportes
+
+### 🧁 API Pastelería
+API REST para gestión de productos y pedidos.
+
+Tecnologías:
+- Laravel
+- MySQL
+- React
+
+## 📚 Actualmente aprendiendo
+
+- Mejores prácticas de desarrollo web
+- Arquitectura de aplicaciones
+- Despliegue de aplicaciones
+
+## 📫 Contacto
+
+📧 lufloresbc@gmail.com
